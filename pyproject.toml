@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loan-approval-system"
+version = "1.0.0"
+description = "Multi-Agent Agentic AI System for Automated Loan Approval"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Capstone Project Team"}
+]
+keywords = [
+    "ai",
+    "agents",
+    "loan-approval",
+    "langgraph",
+    "fastapi",
+    "streamlit",
+    "agentic-ai"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/capstone-project/loan-approval-system"
+Documentation = "https://github.com/capstone-project/loan-approval-system/wiki"
+Repository = "https://github.com/capstone-project/loan-approval-system.git"
+Issues = "https://github.com/capstone-project/loan-approval-system/issues"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+addopts = "-v --strict-markers"
+asyncio_mode = "auto"
